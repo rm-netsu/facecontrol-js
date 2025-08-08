@@ -1,0 +1,27 @@
+{
+	"name": "@rm-netsu/facecontrol-js",
+	"version": "1.0.0",
+	"description": "",
+	"main": "./dist/index.js",
+	"type": "module",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"build": "tsc",
+		"start": "node ./dist/index.js"
+	},
+	"keywords": [],
+	"author": "rm-netsu",
+	"license": "ISC",
+	"packageManager": "pnpm@10.13.1",
+	"dependencies": {
+		"@tensorflow/tfjs-node": "^4.22.0",
+		"canvas": "^3.1.2",
+		"express": "^5.1.0",
+		"face-api.js": "^0.22.2"
+	},
+	"devDependencies": {
+		"@types/express": "^5.0.3",
+		"@types/node": "^24.2.0",
+		"typescript": "^5.9.2"
+	}
+}
